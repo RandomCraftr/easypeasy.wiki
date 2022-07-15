@@ -13,6 +13,6 @@ Easypeasy is devoted to deliver you state of the art methods and latest research
 - **sequencer**: an impressive research work that proposes to sort your data and find the underneath structure in it
 
 # Top 3 spec of easypeasy
-1. Any feature shall expose a one line command that returns the result.
-2. Any feature requiring data as an input shall accept a Python list to feed that data.
-3. Any usage limitation or domain restriction on a result shall be escalated through Exception mechanism.
+1. Any feature must expose a one line command that returns the result.
+2. Any feature requiring data as an input must accept a Python list to feed that data.
+3. Any usage limitation or domain restriction on a result must be escalated through Exception mechanism.
