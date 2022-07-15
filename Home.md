@@ -10,7 +10,7 @@ And because **simplicity opens up science to as many people as possible**, we ta
 
 # Top features of easypeasy
 Easypeasy is devoted to deliver you state of the art methods and latest research algorithms curated for engineering purposes. We'll maintain here a list of top features and link to demonstrative examples. And we'll start along:
-- **sequencer**: an impressive research work that proposed to sort your data and find the underneath structure in it
+- **sequencer**: an impressive research work that proposes to sort your data and find the underneath structure in it
 
 # Top 3 spec of easypeasy
 1. Any feature shall expose a one line command that returns the result.
