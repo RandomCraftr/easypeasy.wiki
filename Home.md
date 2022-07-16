@@ -16,3 +16,6 @@ Easypeasy is devoted to deliver you state of the art methods and latest research
 1. Any feature must expose a one line command that returns the result.
 2. Any feature requiring data as an input must accept a Python list to feed that data.
 3. Any usage limitation or domain restriction on a result must be escalated through Exception mechanism.
+
+# This Python project implements circleci CI/CD !
+Latest status:  [![RandomCraftr](https://circleci.com/gh/RandomCraftr/easypeasy.svg?style=svg)](https://app.circleci.com/pipelines/github/RandomCraftr/easypeasy)
